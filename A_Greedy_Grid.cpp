@@ -1,0 +1,14 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int tc;
+    cin>>tc;
+    while(tc--){
+        int n,m;
+        cin>>n>>m;
+        if(n<2 or m<2) cout<<"NO"<<endl;
+        else if(n==2 and m==2) cout<<"NO"<<endl;
+        else cout<<"YES"<<endl;
+    }
+}
